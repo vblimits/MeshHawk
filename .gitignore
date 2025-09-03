@@ -1,0 +1,91 @@
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE/Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.cproject
+
+# Build artifacts
+build/
+dist/
+*.o
+*.so
+*.a
+*.lib
+*.exe
+*.dll
+
+# Hardware design files
+*.bak
+*.tmp
+*.lck
+*-cache.lib
+*-rescue.lib
+fp-info-cache
+*.net
+*.dsn
+*.ses
+*.kicad_pcb-bak
+*.sch-bak
+
+# Gerber files (uncomment if you don't want to track them)
+# *.gbr
+# *.gbl
+# *.gbo
+# *.gbp
+# *.gbs
+# *.gto
+# *.gtp
+# *.gts
+# *.drl
+# *.pdf
+
+# Simulation files
+*.raw
+*.log
+*.asc~
+
+# Documentation build
+docs/_build/
+*.aux
+*.log
+*.toc
+*.out
+
+# Python (if used for scripts)
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+venv/
+.env
+
+# C/C++ (if used for embedded code)
+*.d
+*.map
+*.hex
+*.bin
+*.elf
+
+# KiCad specific
+fp-lib-table
+sym-lib-table
+
+# Test results
+test_results/
+*.junit
+
+# Temporary files
+temp/
+tmp/
